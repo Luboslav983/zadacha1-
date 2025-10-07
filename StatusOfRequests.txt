@@ -1,0 +1,62 @@
+task 1 
+Request URL
+http://192.168.1.29:8000/api/tasks
+Request Method
+POST
+Status Code
+200 OK
+payload: 
+datetime
+2025-10-10T22:34
+description
+aaaaaaaaaaaa214321dsafcbed vd CCCC
+
+task 1 id 34 
+Request URL
+http://192.168.1.29:8000/api/tasks/34
+Request Method
+PUT
+Status Code
+200 OK
+datetime
+2025-10-10T22:34
+description
+aaaaaaaaaaaa214321dsafcbed vd CCCC AAAA
+
+id 34 
+Request URL
+http://192.168.1.29:8000/api/tasks/complete/34
+Request Method
+PUT
+Status Code
+200 OK
+preview {status: "success"}
+status
+: 
+"success"
+Request URL
+http://192.168.1.29:8000/api/tasks/complete/34
+Request Method
+PUT
+Status Code
+200
+
+TASK 2 
+datetime
+2025-10-09T11:40
+description
+Request URL
+http://192.168.1.29:8000/api/tasks
+Request Method
+POST
+Status Code
+200 OK
+
+
+task 2  id 36 
+Request URL
+http://192.168.1.29:8000/api/tasks/36
+Request Method
+DELETE
+Status Code
+200 OK
